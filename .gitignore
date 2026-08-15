@@ -1,0 +1,35 @@
+# API keys and secrets
+.env
+.env.*
+*.env
+secrets/
+credentials/
+*.key
+*.pem
+
+# Claude/OpenRouter local configuration
+.claude/
+claude-openrouter.env
+*.secret
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
